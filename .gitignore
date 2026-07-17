@@ -1,0 +1,22 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/CodePractice/
+/week-2-html-website
+/week-3-js-algorithms
+/week-3.1-js-algorithms
+/week-4-js-algorithms
+/week-5-JS-challenges
+/week-6-JS-Challenge
+/week-6-playwright-automation
+/week-7-playwright-automation
+/week-8-pw-automation
+/week-9-pw-automation
+/week-10-pw-automation
+
+.DS_Store
