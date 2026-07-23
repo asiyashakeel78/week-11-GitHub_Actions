@@ -34,14 +34,14 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
-    // env:{
-    //   ADMIN_EMAIL: process.env.ADMIN_EMAIL,
-    //   ADMIN_PASSWORD: process.env.ADMIN_PASSWORD,
-    //   USER_EMAIL: process.env.USER_EMAIL,
-    //   USER_PASSWORD: process.env.USER_PASSWORD,
-    //   REALTOR_EMAIL: process.env.REALTOR_EMAIL,
-    //   REALTOR_PASSWORD: process.env.REALTOR_PASSWORD,
-    //   }
+    env:{
+      ADMIN_EMAIL: process.env.ADMIN_EMAIL,
+      ADMIN_PASSWORD: process.env.ADMIN_PASSWORD,
+      USER_EMAIL: process.env.USER_EMAIL,
+      USER_PASSWORD: process.env.USER_PASSWORD,
+      REALTOR_EMAIL: process.env.REALTOR_EMAIL,
+      REALTOR_PASSWORD: process.env.REALTOR_PASSWORD,
+      }
   },
 
   /* Configure projects for major browsers */
