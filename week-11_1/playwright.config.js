@@ -1,5 +1,7 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+import dotenv from 'dotenv'
+dotenv.config();
 
 /**
  * Read environment variables from file.
@@ -27,10 +29,19 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
-   baseURL: 'https://dev.delekhomes.com/',
+  
+   baseURL: process.env.BASE_URL,
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    // env:{
+    //   ADMIN_EMAIL: process.env.ADMIN_EMAIL,
+    //   ADMIN_PASSWORD: process.env.ADMIN_PASSWORD,
+    //   USER_EMAIL: process.env.USER_EMAIL,
+    //   USER_PASSWORD: process.env.USER_PASSWORD,
+    //   REALTOR_EMAIL: process.env.REALTOR_EMAIL,
+    //   REALTOR_PASSWORD: process.env.REALTOR_PASSWORD,
+    //   }
   },
 
   /* Configure projects for major browsers */
